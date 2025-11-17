@@ -1,0 +1,7 @@
+.root {
+    -fx-font-family: 'Segoe UI', Roboto, Arial;
+    -fx-base: #f5f5f5;
+}
+.button {
+    -fx-cursor: hand;
+}

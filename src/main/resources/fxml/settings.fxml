@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vault.controller.SettingsController"
+      alignment="CENTER" spacing="20" style="-fx-padding:30;">
+    
+    <Label text="Settings" style="-fx-font-size:20px; -fx-font-weight:bold;"/>
+    
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Download Directory:"/>
+        <TextField fx:id="directoryField" prefWidth="300" editable="false"/>
+        <Button text="Browse" onAction="#onChooseDirectory"/>
+    </HBox>
+    
+    <Button text="Save Changes" onAction="#onSaveSettings"/>
+    <Label fx:id="statusLabel" text="" style="-fx-text-fill:green;"/>
+</VBox>

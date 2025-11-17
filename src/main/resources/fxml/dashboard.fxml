@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.vault.controller.DashboardController">
+  <left>
+    <VBox spacing="8" style="-fx-background-color:#2b2b2b; -fx-padding:10;">
+      <Label text="Menu" style="-fx-text-fill:white; -fx-font-weight:bold;"/>
+      <Button fx:id="btnUpload" text="Upload" onAction="#onUpload"/>
+      <Button fx:id="btnMyFiles" text="My Files" onAction="#onMyFiles"/>
+      <Button fx:id="btnSearch" text="Search" onAction="#onSearch"/>
+      <Button fx:id="btnSearch" text="Settings" onAction="#onSettings"/>
+    </VBox>
+  </left>
+
+ <center>
+  <VBox spacing="10" alignment="TOP_LEFT" style="-fx-padding:20;">
+    <Label text="Welcome,"/>
+    <Label fx:id="lblUser" text="user"/>
+    <Separator/>
+    <StackPane fx:id="contentArea" />
+  </VBox>
+</center>
+
+</BorderPane>
